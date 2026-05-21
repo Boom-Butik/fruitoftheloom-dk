@@ -1,0 +1,7 @@
+# Gamle URL'er med danske tegn -> nye ASCII-URL'er (301)
+/artikel-undert%C3%B8j            /artikel-undertoej            301!
+/artikel-undert%C3%B8j.html       /artikel-undertoej            301!
+/artikel-undertøj                 /artikel-undertoej            301!
+/artikel-profilbekl%C3%A6dning    /artikel-profilbeklaedning    301!
+/artikel-profilbekl%C3%A6dning.html /artikel-profilbeklaedning  301!
+/artikel-profilbeklædning         /artikel-profilbeklaedning    301!
