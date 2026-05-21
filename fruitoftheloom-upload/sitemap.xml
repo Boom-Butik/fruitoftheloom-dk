@@ -145,6 +145,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://fruitoftheloom.dk/artikel-arbejdstoej</loc>
+    <lastmod>2026-05-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fruitoftheloom.dk/artikel-langaermet</loc>
+    <lastmod>2026-05-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://fruitoftheloom.dk/artikel-fleece</loc>
+    <lastmod>2026-05-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://fruitoftheloom.dk/</loc>
     <lastmod>2026-05-21</lastmod>
     <changefreq>weekly</changefreq>
