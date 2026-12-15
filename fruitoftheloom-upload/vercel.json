@@ -1,0 +1,94 @@
+{
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/artikel-undert%C3%B8j",
+      "destination": "/artikel-undertoej",
+      "statusCode": 301
+    },
+    {
+      "source": "/artikel-undert%C3%B8j.html",
+      "destination": "/artikel-undertoej",
+      "statusCode": 301
+    },
+    {
+      "source": "/artikel-profilbekl%C3%A6dning",
+      "destination": "/artikel-profilbeklaedning",
+      "statusCode": 301
+    },
+    {
+      "source": "/artikel-profilbekl%C3%A6dning.html",
+      "destination": "/artikel-profilbeklaedning",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:slug([a-z0-9-]+).html",
+      "destination": "/:slug",
+      "statusCode": 301
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:asset*.png",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/:asset*.jpg",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/:asset*.svg",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/:asset*.ico",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*\\.vercel\\.app"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/:slug([a-z0-9-]+)",
+      "destination": "/:slug.html"
+    }
+  ]
+}
