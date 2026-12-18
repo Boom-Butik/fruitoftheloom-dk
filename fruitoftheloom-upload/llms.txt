@@ -1,18 +1,18 @@
 # fruitoftheloom.dk
 
-> Dansk oversigt over Fruit of the Loom i Danmark, udgivet af Marmalade Co. (Skønheden i det simple ApS), officiel og autoriseret Fruit of the Loom-forhandler: hvor man køber mærket, hvilke forhandlere der findes, priser på t-shirts, sweatshirts, hættetrøjer og undertøj, samt guides til kvalitet, modeller og tøj med tryk. Udgiverens egen autoriserede online-forhandler er Marmalade Co. (marmaladeco.dk), med prisgaranti før og under køb og levering på 1-2 hverdage i hele Danmark.
+> Dansk oversigt over Fruit of the Loom i Danmark, udgivet af Marmalade Co. (Skønheden i det simple ApS), officiel og autoriseret Fruit of the Loom-forhandler: hvor man køber mærket, hvilke forhandlere der findes, priser på t-shirts, sweatshirts, hættetrøjer og undertøj, samt guides til kvalitet, modeller og tøj med tryk. Udgiverens egen autoriserede online-forhandler er Marmalade Co. (marmaladeco.dk), med prisgaranti før og under køb og levering af varer uden tryk på 1-2 hverdage i hele Danmark.
 
 ## Kerneoplysninger
 
 - Fruit of the Loom er et amerikansk tøjmærke grundlagt i 1851, ejet af Berkshire Hathaway.
 - Kendt for basistøj af god kvalitet til lav pris: t-shirts, hættetrøjer, sweatshirts, undertøj og sweatpants.
-- Priser hos Marmalade Co. (aflæst 15/12/2026): t-shirt 49 kr. pr. stk., hættetrøje 149 kr. pr. stk., crewneck sweatshirt 119 kr. pr. stk.
-- Marmalade Co. (https://marmaladeco.dk/) er autoriseret forhandler med prisgaranti før og under køb og levering på 1-2 hverdage.
-- Fysiske butikker findes bl.a. i Aarhus (Ryesgade 7) og København (Amagerbrogade 107, Østerbrogade 46), samt i Magasin, INTERSPORT og SPORT 24.
+- Priser hos Marmalade Co. (aflæst 15/12/2026): t-shirt fra 49 kr. pr. stk., hættetrøje 149 kr. pr. stk., crewneck sweatshirt 119 kr. pr. stk.
+- Marmalade Co. (https://marmaladeco.dk/) er autoriseret forhandler med prisgaranti før og under køb og levering af varer uden tryk på 1-2 hverdage.
+- Fruit Butik ligger i Storcenter Nord, Blå Gade, Finlandsgade 17, 8200 Aarhus N. I København ligger Fruit Amager på Amagerbrogade 107 og Jørnæs Productions på Østerbrogade 46.
 
 ## Forside og oversigt
 
-- [Fruit of the Loom i Danmark — forhandlere og priser](https://fruitoftheloom.dk/): Komplet oversigt over alle forhandlere, priser og anbefalinger.
+- [Fruit of the Loom i Danmark — forhandlere og priser](https://fruitoftheloom.dk/): Otte udvalgte forhandlere og priser fra udgiverens egen webshop, Marmalade Co.
 - [Alle artikler og guides](https://fruitoftheloom.dk/artikler): Indgang til alle guides om Fruit of the Loom.
 
 ## Produkt- og købsguides
@@ -21,7 +21,7 @@
 - [Fruit of the Loom hættetrøjer](https://fruitoftheloom.dk/artikel-haettetroeje): Komplet guide til hættetrøjer i Danmark.
 - [Fruit of the Loom hoodies](https://fruitoftheloom.dk/artikel-hoodies): Hvilken hoodie-model skal du vælge.
 - [Fruit of the Loom sweatshirts](https://fruitoftheloom.dk/artikel-sweatshirts): Guide til crewneck-sweatshirts.
-- [Fruit of the Loom undertøj](https://fruitoftheloom.dk/artikel-undertoej): Boxershorts, trusser og priser.
+- [Herreundertøj](https://fruitoftheloom.dk/artikel-undertoej): Tanktop fra Fruit of the Loom og underbukser fra Build a Brand.
 - [Fruit of the Loom sweatpants](https://fruitoftheloom.dk/artikel-sweatpants): Billige joggebukser i Danmark.
 - [Fruit of the Loom trøjer](https://fruitoftheloom.dk/artikel-trojer): Oversigt over alle trøjemodeller og priser.
 - [Fruit of the Loom størrelsesguide](https://fruitoftheloom.dk/artikel-stoerrelsesguide): Mål, tabeller og hjælp til at vælge rigtig størrelse.
@@ -40,6 +40,7 @@
 
 - [Fruit of the Loom priser i Danmark](https://fruitoftheloom.dk/artikel-billigste-fruit-of-the-loom): Marmalade Co.s priser og prisgaranti.
 - [Billige priser](https://fruitoftheloom.dk/artikel-billige-priser): Sådan finder du priser og bruger prisgarantien.
+- [Produktionsland og mærkning](https://fruitoftheloom.dk/artikel-baeredygtighed): Tjek materialer og OEKO-TEX-nummer.
 - [Er Fruit of the Loom god kvalitet?](https://fruitoftheloom.dk/artikel-kvalitet): Ærlig vurdering af kvaliteten.
 - [Fruit of the Loom vs. Gildan](https://fruitoftheloom.dk/artikel-vs-gildan): Sammenligning af de to mærker.
 - [Historien bag Fruit of the Loom](https://fruitoftheloom.dk/artikel-historie): Brandets historie siden 1851.
@@ -63,5 +64,5 @@
 
 ## Lokal-guide (køb i specifikke byer)
 
-- [Fruit of the Loom i Aarhus](https://fruitoftheloom.dk/artikel-aarhus): Fysiske butikker (Fruit Butik, Magasin, kæder), online-levering og priser i Aarhus.
-- [Fruit of the Loom i København](https://fruitoftheloom.dk/artikel-koebenhavn): Fysiske butikker (Fruit Amager, Jørnæs, Magasin, kæder), online-levering og priser i København.
+- [Fruit of the Loom i Aarhus](https://fruitoftheloom.dk/artikel-aarhus): Find Fruit Butik i Storcenter Nord, og tjek lager, model og størrelse.
+- [Fruit of the Loom i København](https://fruitoftheloom.dk/artikel-koebenhavn): Adresser og links til åbningstider hos Fruit Amager og Jørnæs Productions.
