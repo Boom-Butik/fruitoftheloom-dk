@@ -18,7 +18,7 @@
   <style>
     *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
     :root { --black:#111; --white:#fff; --off-white:#f8f8f6; --border:#e5e5e0; --mid-gray:#888; --fruit-red:#CC2529; }
-    #brystmaal, #boern { scroll-margin-top: 84px; }
+    #brystmaal, #boern { scroll-margin-top: 120px; }
     body { font-family:'Jost',sans-serif; background:var(--white); color:var(--black); line-height:1.6; -webkit-font-smoothing:antialiased; }
     header { background:var(--white); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:100; }
     .header-inner { max-width:1200px; margin:0 auto; padding:0 32px; height:68px; display:flex; align-items:center; justify-content:space-between; }
@@ -234,22 +234,5 @@
   </div>
 </footer>
 <div class="mobile-cta"><a href="https://marmaladeco.dk/collections/fruit-of-the-loom?utm_source=fruitoftheloom.dk&utm_medium=referral&utm_campaign=organic&utm_content=mobile-sticky-cta&utm_term=artikel-stoerrelsesguide" rel="nofollow sponsored" target="_blank">Se priser hos Marmalade Co. →</a></div>
-<script>
-  // Jost kan flytte overskriften efter browserens første spring til tabellen.
-  if (location.hash === '#brystmaal' || location.hash === '#boern') {
-    const target = document.getElementById(location.hash.slice(1));
-    const navigation = performance.getEntriesByType('navigation')[0];
-    let interrupted = false;
-    for (const event of ['pointerdown', 'wheel', 'touchstart', 'keydown']) {
-      addEventListener(event, () => { interrupted = true; }, { once: true, passive: true });
-    }
-    addEventListener('load', async () => {
-      await document.fonts.ready;
-      if (!interrupted && navigation?.type === 'navigate' && target.matches(':target')) {
-        target.scrollIntoView({ behavior: 'instant' });
-      }
-    }, { once: true });
-  }
-</script>
 </body>
 </html>
