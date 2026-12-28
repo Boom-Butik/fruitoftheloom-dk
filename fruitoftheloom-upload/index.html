@@ -695,7 +695,7 @@
       letter-spacing: 0.04em; text-align: center; color: #444;
     }
 
-    @media (max-width: 768px) {
+    @media (max-width: 768px), (max-width:48em) {
       .header-inner { padding: 0 16px; }
 
       .logo-icon { height: 36px; }
@@ -802,7 +802,7 @@
 
     .privacy a:hover { text-decoration: underline; }
 
-    @media (max-width: 768px) {
+    @media (max-width: 768px), (max-width:48em) {
       .privacy { padding: 48px 16px; }
     }
 
@@ -886,7 +886,7 @@
 
     .btn-all-articles:hover { opacity: 0.8; }
 
-    @media (max-width: 768px) {
+    @media (max-width: 768px), (max-width:48em) {
       .articles-teaser { padding: 48px 16px; }
       .teaser-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
     }
@@ -897,14 +897,16 @@
       /* === Mobil-nav + sticky CTA (tilføjet for mobiloptimering) === */
     .nav-toggle { display:none; background:none; border:0; padding:6px; font-size:1.6rem; line-height:1; cursor:pointer; color:var(--black); }
     .mobile-cta { display:none; }
-    @media (max-width:768px) {
+    @media (max-width:768px), (max-width:48em) {
       .nav-toggle { display:block; }
       header nav { display:none; position:absolute; top:100%; left:0; right:0; background:var(--white,#fff); border-bottom:1px solid var(--border,#e5e5e0); flex-direction:column; gap:0; padding:4px 16px 12px; box-shadow:0 10px 24px rgba(0,0,0,0.08); }
-      header nav.open { display:flex; }
+      header nav.open { display:flex; max-height:calc(100dvh - 100%); overflow-y:auto; }
       header nav a { padding:14px 2px; border-top:1px solid var(--border,#e5e5e0); font-size:0.92rem; }
       td { overflow-wrap:normal; }
       body { overflow-wrap:anywhere; }
       .header-inner { height:auto; min-height:68px; }
+    }
+    @media (max-width:768px) {
       .mobile-cta { display:flex; position:sticky; bottom:0; z-index:200; background:var(--fruit-red,#CC2529); align-items:center; justify-content:center; gap:8px; padding:13px 16px; box-shadow:0 -4px 16px rgba(0,0,0,0.14); }
       .mobile-cta a { color:#fff; font-weight:800; font-size:0.85rem; letter-spacing:0.04em; text-decoration:none; text-transform:uppercase; }
       .mobile-cta a { text-align:center; }
@@ -913,7 +915,7 @@
     .quick-answer { background:#fff8e6; border:1px solid #ead9a0; border-left:4px solid #e8c53a; padding:18px 22px; margin:0 auto 20px; max-width:min(820px, 100% - 32px); border-radius:2px; }
     .quick-answer .qa-label { font-size:0.66rem; font-weight:800; letter-spacing:0.2em; text-transform:uppercase; color:#8a6a00; margin-bottom:6px; }
     .quick-answer p { font-size:0.97rem; color:#3a2e00; line-height:1.65; margin:0; }
-    @media (max-width:768px) { .quick-answer { margin:0 16px 18px; padding:16px 18px; } .quick-answer p { font-size:0.92rem; } }
+    @media (max-width:768px), (max-width:48em) { .quick-answer { margin:0 16px 18px; padding:16px 18px; } .quick-answer p { font-size:0.92rem; } }
   </style>
   <meta property="og:site_name" content="fruitoftheloom.dk" />
   <meta property="og:image" content="https://fruitoftheloom.dk/guide-danmark.png" />

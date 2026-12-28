@@ -55,18 +55,20 @@
     .related { border-top:1px solid var(--border); margin-top:48px; padding-top:24px; }
     .related a { color:var(--fruit-red); font-weight:700; text-decoration:none; }
     .related a:hover { text-decoration:underline; }
-    @media (max-width:768px) { .header-inner { padding:0 16px; } nav { display:none; } .logo-icon { height:36px; } .article-wrap { padding:40px 16px 56px; } footer { padding:32px 16px; } .footer-inner { flex-direction:column; gap:12px; } }
+    @media (max-width:768px), (max-width:48em) { .header-inner { padding:0 16px; } nav { display:none; } .logo-icon { height:36px; } .article-wrap { padding:40px 16px 56px; } footer { padding:32px 16px; } .footer-inner { flex-direction:column; gap:12px; } }
       /* === Mobil-nav + sticky CTA (tilføjet for mobiloptimering) === */
     .nav-toggle { display:none; background:none; border:0; padding:6px; font-size:1.6rem; line-height:1; cursor:pointer; color:var(--black); }
     .mobile-cta { display:none; }
-    @media (max-width:768px) {
+    @media (max-width:768px), (max-width:48em) {
       .nav-toggle { display:block; }
       header nav { display:none; position:absolute; top:100%; left:0; right:0; background:var(--white,#fff); border-bottom:1px solid var(--border,#e5e5e0); flex-direction:column; gap:0; padding:4px 16px 12px; box-shadow:0 10px 24px rgba(0,0,0,0.08); }
-      header nav.open { display:flex; }
+      header nav.open { display:flex; max-height:calc(100dvh - 100%); overflow-y:auto; }
       header nav a { padding:14px 2px; border-top:1px solid var(--border,#e5e5e0); font-size:0.92rem; }
       .article-wrap table.size, .table-section table { display:block; overflow-x:auto; -webkit-overflow-scrolling:touch; }
       body { overflow-wrap:anywhere; }
       .header-inner { height:auto; min-height:68px; }
+    }
+    @media (max-width:768px) {
       .mobile-cta { display:flex; position:sticky; bottom:0; z-index:200; background:var(--fruit-red,#CC2529); align-items:center; justify-content:center; gap:8px; padding:13px 16px; box-shadow:0 -4px 16px rgba(0,0,0,0.14); }
       .mobile-cta a { color:#fff; font-weight:800; font-size:0.85rem; letter-spacing:0.04em; text-decoration:none; text-transform:uppercase; }
     }
